@@ -15,7 +15,7 @@
   </a>
   <img src="https://img.shields.io/github/repo-size/zhanren382/Some-Materials-About-Post-Graduation?style=flat&color=blue" alt="Repo Size">
   <img src="https://img.shields.io/badge/来源-知乎/B站/CSDN-orange" alt="来源">
-  <img src="https://img.shields.io/badge/状态-持续更新中-green" alt="Status">
+  <img src="https://img.shields.io/badge/状态-基本完成-green" alt="Status">
 </p>
 
 > 引用了知乎的部分资料，建议使用电脑端观看。很多东西新生手册都有，就不搬了。欢迎点 Star。
@@ -258,13 +258,12 @@
 - 目前工作与生活部分收录的资源
 - 目前赚钱部分收录的资源
 - 家教指南
-- 杂项部分新增在线视频格式转换网站
 
 [↑ 回到总览](#都有什么总览)
 
 ---
 
-<p align="center"><sub>© zhanren382 · 资料仓库 · 持续更新中 · 有建议欢迎加我 QQ 167669391</sub></p>
+<p align="center"><sub>© zhanren382 · 资料仓库  · 有建议欢迎加我 QQ 167669391</sub></p>
 
 </div>
 <p align="center"><sub>© zhanren382 · 资料仓库 · 有建议欢迎加我 QQ 167669391</sub></p>
