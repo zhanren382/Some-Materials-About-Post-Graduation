@@ -217,7 +217,6 @@
 - 盗版软件下载：<https://www.uy5.net/>
 - 盗版游戏网站：<https://www.gamer520.com/>
 - 游戏 DLC 补丁：<https://juij.fun/>
-- 在线视频格式转换网站（新增收录，链接待确认）：`<待填：请提供具体 URL>`
 - B站视频解析：<https://tools.lailiyun.com/tool/bilibili-parser/>
 - 在线音频处理：<https://www.xaudiopro.com/easyedit/>
 
