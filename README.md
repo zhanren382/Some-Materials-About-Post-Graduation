@@ -10,7 +10,7 @@
   </a>
   <img src="https://img.shields.io/github/repo-size/zhanren382/Some-Materials-About-Post-Graduation?style=flat&color=blue" alt="Repo Size">
   <img src="https://img.shields.io/badge/来源-知乎、B站、CSDN-orange" alt="来源">
-  <img src="https://img.shields.io/badge/状态-持续更新-green" alt="Status">
+  <img src="https://img.shields.io/badge/状态-基本完成-green" alt="Status">
 </p>
 
 > **使用提示**：仓库以链接导航为主，建议在电脑端浏览。很多内容新生手册里也有，这里只做补充；引用了知乎的部分资料，链接失效请以实际为准。如果觉得有用，欢迎点个 ⭐ Star 支持一下。
