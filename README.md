@@ -1,5 +1,288 @@
-https://github.com/zhanren382/Some-Materials-About-Post-Graduation/tree/main
+<h1 align="center">毕业后及大三大四可能会用到的资料</h1>
 
-<p align="center"><sub>© zhanren382 · 资料仓库  · 有建议欢迎加我 QQ 167669391</sub></p>
+<p align="center">
+  <em>对「新生手册」的补充 · 收录大三大四与毕业后可能用到的资源链接</em>
+</p>
 
-</div>
+<p align="center">
+  <a href="https://github.com/zhanren382/Some-Materials-About-Post-Graduation/stargazers">
+    <img src="https://img.shields.io/github/stars/zhanren382/Some-Materials-About-Post-Graduation?style=flat&color=yellow" alt="Stars">
+  </a>
+  <img src="https://img.shields.io/github/repo-size/zhanren382/Some-Materials-About-Post-Graduation?style=flat&color=blue" alt="Repo Size">
+  <img src="https://img.shields.io/badge/来源-知乎、B站、CSDN-orange" alt="来源">
+  <img src="https://img.shields.io/badge/状态-持续更新-green" alt="Status">
+</p>
+
+> **使用提示**：仓库以链接导航为主，建议在电脑端浏览。很多内容新生手册里也有，这里只做补充；引用了知乎的部分资料，链接失效请以实际为准。如果觉得有用，欢迎点个 ⭐ Star 支持一下。
+
+---
+
+## 目录总览
+
+| 分类 | 收录内容 | 直达 |
+| :--- | :--- | :---: |
+| **学术** | 毕业论文 LaTeX / PPT 模板（中国海洋大学）、论文流程、查重网站、Overleaf、流程图工具、电子书下载 | [细看 →](#学术) |
+| **考公** | 编制类型、公务员部门介绍、考公流程 / 时间点 / 题型、山东选调生公告（2027）、国家公务员局专题网站、公开真题库、刷题 App（粉笔）、选岗 App（公考雷达）、B 站讲题 UP | [细看 →](#考公) |
+| **机器学习** | Linux 教程、Anaconda / Docker 配置、数据来源（Kaggle / Heywhale / OpenDataLab / 深证信）、Matlab 量化交易教程、YOLO 视觉模型、ROS 学习 | [细看 →](#机器学习) |
+| **工作与生活** | 简历编写、劳动合同、五险一金、工资 / 个税、就业补贴申请、发票报销、大厂薪资职级、劳动仲裁案例、人情世故指南；租房 / 保障房 / 人才公寓、宽带、电动车通勤与上牌、医保报销、高性价比人生指南、程序员延寿 / 做饭指南 | [细看 →](#工作与生活) |
+| **赚钱** | 投资与副业文章、初学者投资指南、量化炒股（指向机器学习部分）、家教简历 / 试课经验 PDF、线上家教手册 PDF | [细看 →](#赚钱) |
+| **杂项** | 付费 VPN 机场、盗版软件 / 游戏网站、游戏 DLC 补丁、电子书下载、论文查重、B 站视频解析、在线音频处理 | [细看 →](#杂项) |
+| **口琴社团资料** | 简谱资源（B 站搜索）、滚动简谱 UP 主、口琴社 QQ 群 | [细看 →](#口琴社团资料) |
+| **建议** | 给 20 多岁大学生的建议、焦虑与人生感悟等知乎问答 | [细看 →](#建议) |
+
+---
+
+## 学术
+
+### 工具与模板
+
+- [Overleaf](https://www.overleaf.com/) — 在线 LaTeX 写作网站
+- [draw.io](https://app.diagrams.net/) — 在线流程图绘制工具
+- [中国海洋大学本科生毕业论文 LaTeX 模板](https://github.com/summitgao/OUC-LaTex-bachelor)
+- [中国海洋大学 LaTeX 学术风格 PPT 模板](https://github.com/lonelyuan/OUC-Beamer-GreenPark-Template)
+
+### 论文流程与查重
+
+- [本科毕业论文流程（知乎）](https://www.zhihu.com/question/1893823354277976009)
+- [论文查重网站（知乎）](https://zhuanlan.zhihu.com/p/1978850268574659060) — 毕业论文用学校内的系统查重（限三次），用 paper yy 就行了
+
+### 电子书
+
+- [电子书下载（Z-Library）](https://zh.z-library.ec/)
+
+<sub>[↑ 回到总览](#目录总览)</sub>
+
+---
+
+## 考公
+
+### 编制与部门
+
+- [编制的几种类型（知乎）](https://www.zhihu.com/question/553627730)
+- [如何成为公务员（知乎）](https://www.zhihu.com/question/475080513)
+- [公务员部门职能职责及岗位介绍大全（知乎专栏）](https://zhuanlan.zhihu.com/p/548482378)
+- [公务员各大部门全面介绍（知乎专栏）](https://zhuanlan.zhihu.com/p/526986680)
+
+> 上面两个部门介绍看看就得了，谈待遇之前你得先能考进去。
+
+### 考公流程与资料
+
+- [developer2gwy：程序员到公务员](https://github.com/miss-mumu/developer2gwy) — 一份开源公务员考试的最佳实践指南，也是一部解构体制工作生活的说明手册（更新至 2024 年，部分链接可能已失效）
+- [考公时间点（知乎专栏）](https://zhuanlan.zhihu.com/p/530283447) — 2022 年整理，不过每年省考、国考的时间点基本一样
+- [公考题型（知乎专栏）](https://zhuanlan.zhihu.com/p/1947328239010845538)
+- [B 站考公讲题 UP：陈怀安_Aaa](https://space.bilibili.com/500971120)
+- [公开真题库](https://gwy.gkzhenti.cn/)
+- 刷题 App：粉笔
+- 选岗 App：公考雷达
+
+### 官方公告网站
+
+- [山东省 2027 年度选拔录用选调生公告](https://linyi.dtdjzx.gov.cn/web/dtdjzx/dtrdtzgg/129481.html)
+- [选调生这条路怎么走？（知乎）](https://www.zhihu.com/question/579987750)
+- [国家公务员局 · 中央机关及其直属机构 2027 年度考试录用公务员专题网站](http://bm.scs.gov.cn/pp/gkweb/core/web/ui/business/home/gkhome.html)
+- [山东省省级机关及其直属机构考试网站](https://cms.dtdjzx.gov.cn/staticPage/dtzg/gwygz/lygwy/gwygzlygwy.html)
+
+### 私货时间
+
+- [公务员未来一直会很吃香吗？（2026）](https://www.zhihu.com/question/632797077)
+- [国考冰火两重天：83 岗零报名，都是哪些熟悉单位？](https://zhuanlan.zhihu.com/p/2098389188999696515)
+- [你有没有什么忠告给现在的考公人？](https://www.zhihu.com/question/542681824) — 注意回答的时间
+
+<sub>[↑ 回到总览](#目录总览)</sub>
+
+---
+
+## 机器学习
+
+### 环境与工具
+
+- [Linux 系统教程和指令（菜鸟教程）](https://www.runoob.com/linux/linux-tutorial.html)
+- [Anaconda 官网](https://anaconda.org/)
+- [Anaconda 使用教程（CSDN）](https://blog.csdn.net/weixin_56197703/article/details/124630222)
+- [Docker 教程（腾讯云开发者社区）](https://cloud.tencent.com/developer/article/2423877)
+- [Docker 镜像加速状态](https://status.1panel.top/)
+
+### 数据来源
+
+- [Kaggle](https://www.kaggle.com/)
+- [Heywhale 和鲸社区](https://www.heywhale.com/auth/login?redirect=/mw/workspace/index)
+- [OpenDataLab](https://opendatalab.org.cn/)
+- [深证信数据服务平台](https://webapi.cninfo.com.cn/#/marketData)
+
+### 教程与实战
+
+- [Matlab 量化交易教程（B 站）](https://www.bilibili.com/video/BV1as411c7dM/)
+- [视觉模型 YOLO 官网](https://docs.ultralytics.com/zh)
+- [YOLO 实战（博客园）](https://www.cnblogs.com/sixuwuxian?page=1)
+- [ROS 学习（知乎专栏）](https://zhuanlan.zhihu.com/p/639234090)
+- [ROS 指令（CSDN）](https://blog.csdn.net/m0_58954356/article/details/155497277)
+
+<sub>[↑ 回到总览](#目录总览)</sub>
+
+---
+
+## 工作与生活
+
+### 就业与工作部分
+
+- [简历编写（知乎专栏）](https://zhuanlan.zhihu.com/p/695527962)
+- [劳动合同部分（知乎）](https://www.zhihu.com/question/2069021576067027168)
+- [工资构成和个税（知乎专栏）](https://zhuanlan.zhihu.com/p/2037930046011221411)
+- [什么是五险一金（知乎专栏）](https://zhuanlan.zhihu.com/p/601570004)
+- 大学生就业补贴申请（需要社保卡，直接线下找一家银行办理就行）：[链接 1](https://zhuanlan.zhihu.com/p/437481132) · [链接 2](https://zhuanlan.zhihu.com/p/268923490)
+- [发票报销（B 站）](https://www.bilibili.com/video/BV1P14y1i7Dt/)
+- [互联网大厂薪资和职级（2022 年，知乎专栏）](https://zhuanlan.zhihu.com/p/401913003)
+- [劳动仲裁失败案例（知乎专栏）](https://zhuanlan.zhihu.com/p/676726944)
+- [骑驴找马找工作（知乎，2020 年）](https://www.zhihu.com/question/346862750)
+- [人情世故指南](https://github.com/kkk-bot/HowToGetAlong)
+
+> 写在最后：上班摸鱼记得多刷知乎。
+
+### 私货时间
+
+- [秋招 2027 大家都怎么样了？（知乎）](https://www.zhihu.com/question/2098950710863848420)
+
+### 生活部分
+
+#### 租房与宽带
+
+- [租房与宽带（B 站）](https://www.bilibili.com/video/BV1MDA6zHEFE/)
+
+> - 目前还有很多政府保障房和人才公寓，这类房源请在当地政府的官方 App 上找，比如武汉就是「安居链」App（人才公寓一般要排队，可以先租个民房慢慢排）。
+> - 宽带：政府保障房可能自带，没有的话需要自己买，在淘宝上下单上门安装即可，价格一般比自带的便宜。
+
+#### 通勤 / 电动车
+
+- [电动车的分类（知乎）](https://www.zhihu.com/question/532161439/answer/2520754573)
+- [学习骑电动车（B 站）](https://www.bilibili.com/video/BV1HV4y1q7Nu/)
+- [网购电瓶车（B 站）](https://www.bilibili.com/video/BV1Ji421f7yX/)
+- [电瓶车上牌（B 站）](https://www.bilibili.com/video/BV1QW421X7s6/)
+
+> 一些个人经验：
+> - 线下买售后比较好，还可以让老板帮忙上牌，在哪买看个人。
+> - 电动车牌照最好在买车后两周内上好；头盔平时应该不用戴（作者在武汉，其他地方不清楚）。
+> - 买车后一定要备好雨衣和头盔。下大雨时务必要戴头盔——普通雨衣的面罩在暴雨中基本看不清路。
+> - 不要在下雨天单手骑车撑伞，会摔。
+> - 不要用电动自行车载成年人，多坐一个小孩还可以，除非对自己的技术很有自信。
+
+#### 医保报销
+
+- [医保到底是怎么报销的？（知乎专栏）](https://zhuanlan.zhihu.com/p/51385472)
+
+#### 生活指南仓库
+
+- [高性价比人生指南](https://github.com/eternity4719/HowToLiveBetter)
+- [程序员延寿指南 · HowToLiveLonger](https://github.com/geekan/HowToLiveLonger)
+- [《程序员做饭指南》](https://github.com/Anduin2017/HowToCook)
+
+#### 生活正常物价
+
+> 目录「生活正常物价」目前为占位，待补充。
+
+<sub>[↑ 回到总览](#目录总览)</sub>
+
+---
+
+## 赚钱
+
+### 投资与副业
+
+- [我们正迎来一个遍地流血的时代（知乎专栏）](https://zhuanlan.zhihu.com/p/2090557412658918429)
+- [初学者的投资指南](https://github.com/xuchonglang/investing-for-beginners)
+- 量化（即用代码炒股）请到 [机器学习](#机器学习) 部分观看
+- [Stripe 引荐流量榜](https://seo.web.cafe/referring/?view=insights)
+- [10 个利润恐怖的搞钱网站，一年做了 57W（知乎专栏）](https://zhuanlan.zhihu.com/p/2016878461810127897)
+- [下一个风口最可能是什么？（知乎）](https://www.zhihu.com/question/343009345)
+
+### 家教相关文件
+
+- [家教简历以及试课经验.pdf](./赚钱/家教简历以及试课经验.pdf)
+- [线上家教手册.pdf](./赚钱/线上家教手册.pdf)
+
+<sub>[↑ 回到总览](#目录总览)</sub>
+
+---
+
+## 杂项
+
+### 工具网站
+
+- [付费 VPN 机场](https://bigairport-mirror.com/)
+- [盗版软件下载](https://www.uy5.net/)
+- [盗版游戏网站](https://www.gamer520.com/)
+- [游戏 DLC 补丁](https://juij.fun/)
+- [B 站视频解析](https://tools.lailiyun.com/tool/bilibili-parser/)
+- [在线音频处理](https://www.xaudiopro.com/easyedit/)
+
+### 资料与查重
+
+- [电子书下载（Z-Library）](https://zh.z-library.ec/)
+- [论文查重网站（知乎）](https://zhuanlan.zhihu.com/p/1978850268574659060) — 用 paper yy 就行了
+
+<sub>[↑ 回到总览](#目录总览)</sub>
+
+---
+
+## 口琴社团资料
+
+- 简谱在 B 站直接搜一般就有：[bilibili](https://www.bilibili.com/)
+
+### 滚动简谱 UP 主
+
+- <https://space.bilibili.com/128615547>
+- <https://space.bilibili.com/349492462>
+
+> 大部分资料都放在中国海洋大学口琴社 QQ 群里了。想加入社团的可以私聊我，QQ：167669391。
+
+<sub>[↑ 回到总览](#目录总览)</sub>
+
+---
+
+## 建议
+
+- [你有什么建议给 20 多岁的大学生？（知乎）](https://www.zhihu.com/question/2105324942564897669)
+- [为什么现在的 00 后好像什么都看透了？（知乎）](https://www.zhihu.com/question/2105324942564897669)
+- [如何解决自己的焦虑不安？（知乎）](https://www.zhihu.com/question/1887659195458881492)
+- [工作十年以后，你用什么爱好，来拯救疲惫又琐碎的生活？（知乎）](https://www.zhihu.com/question/2066711432314591019)
+- [到目前为止，人生最大的感悟是什么？（知乎）](https://www.zhihu.com/question/1910290822122944308)
+
+<sub>[↑ 回到总览](#目录总览)</sub>
+
+---
+
+## 相关仓库
+
+- 中国海洋大学新手手册：<https://haida2026.cn/>
+- 作者书单（建设中）：<https://github.com/zhanren382/miaomiao-book-list>
+
+---
+
+## 求个 Star
+
+如果觉得这份资料对你有用，**点个 ⭐ Star** 支持一下，也方便以后快速找到：
+
+<a href="https://github.com/zhanren382/Some-Materials-About-Post-Graduation">
+  <img src="https://img.shields.io/github/stars/zhanren382/Some-Materials-About-Post-Graduation?style=social" alt="Star">
+</a>
+
+也欢迎分享仓库链接、提 Issue 或 PR 补充资源。
+
+---
+
+## 更新历史
+
+- 完成「学术」部分
+- 完成「考公」部分
+- 完成「机器学习」部分
+- 完成「工作与生活」部分（首批资源）
+- 完成「赚钱」部分（首批资源）
+- 收录家教相关 PDF：家教简历 / 试课经验、线上家教手册
+- 补充「建议」目录、医保报销等条目，并优化 README 版式
+
+<sub>[↑ 回到总览](#目录总览)</sub>
+
+---
+
+<p align="center">
+  <sub>© zhanren382 · 资料仓库 · 有建议欢迎加 QQ 167669391</sub>
+</p>
