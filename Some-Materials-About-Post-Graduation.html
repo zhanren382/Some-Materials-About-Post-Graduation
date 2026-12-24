@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>毕业后及大三大四可能会用到的资料</title>
+<meta name="description" content="对「新生手册」的补充：收录大三大四与毕业后可能用到的资源链接。">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#f7f6f2; --surface:#fff; --surface-2:#faf9f6;
+  --ink:#1e2530; --ink-2:#3c4655; --muted:#6b7485;
+  --line:#e6e2d8; --line-2:#d6d0c3;
+  --accent:#2f5fe0; --accent-soft:#e9efff;
+  --notice-bg:#fff8e6; --notice-line:#efdcab; --notice-ink:#6b5114;
+  --quote-bg:#f4f7ff; --quote-line:#93b0f5;
+  --shadow:0 1px 2px rgba(20,25,35,.05),0 8px 24px -18px rgba(20,25,35,.35);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  font-size:15px; line-height:1.7; -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
+
+/* 顶部 */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);
+  background:
+    radial-gradient(42% 90% at 15% 0%,rgba(59,110,246,.14),transparent 70%),
+    radial-gradient(36% 80% at 85% 10%,rgba(16,163,127,.12),transparent 70%),
+    var(--surface);}
+.hero-inner{padding:52px 0 44px;text-align:center}
+.hero .eyebrow{display:inline-block;padding:4px 12px;border-radius:999px;border:1px solid var(--line);
+  background:var(--surface-2);color:var(--muted);font-size:12px;font-weight:600;letter-spacing:.04em;margin-bottom:18px}
+.hero-title{margin:0 0 12px;font-size:clamp(28px,4.4vw,42px);line-height:1.25;font-weight:800;letter-spacing:-.02em}
+.hero-sub{margin:0;color:var(--ink-2);font-size:15.5px}
+.badges{margin:20px 0 0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.badges img{height:20px}
+.hero-star img{height:26px}
+
+/* 更新说明 */
+.notice-wrap{margin-top:26px;margin-bottom:8px}
+.notice{max-width:780px;margin:0 auto;padding:15px 20px;
+  border:1px solid var(--notice-line);border-radius:12px;
+  background:var(--notice-bg);color:var(--notice-ink);font-size:13.5px;line-height:1.75;text-align:center}
+.notice svg{display:inline-block;width:17px;height:17px;vertical-align:-3px;margin-right:5px}
+.notice>div{display:inline}
+.notice strong{font-weight:700}
+.notice a{color:#9a5b00;font-weight:650;text-decoration:underline;text-underline-offset:3px;word-break:break-all}
+
+/* 工具条 */
+.toolbar{position:sticky;top:0;z-index:40;margin-top:20px;
+  background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line)}
+.toolbar-inner{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:12px 0}
+.search{position:relative;flex:1 1 260px}
+.search svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--muted)}
+.search input{width:100%;height:40px;padding:0 14px 0 38px;border:1px solid var(--line);border-radius:10px;
+  background:var(--surface);color:var(--ink);font:inherit;font-size:14px;outline:none;box-shadow:var(--shadow)}
+.search input:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.search input::placeholder{color:var(--muted)}
+.nav-links{display:flex;flex-wrap:wrap;gap:6px}
+.nav-links a{padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface);
+  color:var(--ink-2);font-size:12.5px;font-weight:600;white-space:nowrap}
+.nav-links a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.nav-links a.active{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.hit{color:var(--muted);font-size:12.5px;white-space:nowrap}
+
+/* 正文 */
+main{padding:30px 0 56px;min-height:40vh}
+h2{font-size:22px;line-height:1.3;font-weight:750;letter-spacing:-.01em;margin:0}
+h3{font-size:16px;font-weight:700;margin:0}
+h4{font-size:14.5px;font-weight:700;margin:0;color:var(--ink-2)}
+.section{scroll-margin-top:76px;padding-top:26px}
+.section+.section{margin-top:14px;border-top:1px solid var(--line)}
+.section-head{display:flex;align-items:baseline;gap:10px;margin-bottom:4px}
+.section-num{width:22px;height:22px;flex:none;border-radius:7px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-size:12px;font-weight:750}
+.sub-block{margin-top:22px}
+.sub-head{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.sub-head::before{content:"";width:3px;height:15px;border-radius:2px;background:var(--accent);opacity:.65}
+.sub-block h4{margin:0}
+
+/* 总览表 */
+.table-card{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;font-size:13.8px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--surface-2);color:var(--muted);font-size:12px;letter-spacing:.04em;font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:first-child{white-space:nowrap;font-weight:650}
+td:last-child{white-space:nowrap;text-align:right}
+tbody tr:hover{background:var(--surface-2)}
+
+/* 资源列表 */
+ul.resource-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.resource-list li{position:relative;padding:11px 15px 11px 30px;border:1px solid var(--line);
+  border-radius:11px;background:var(--surface);box-shadow:var(--shadow);transition:border-color .15s,transform .15s}
+ul.resource-list li:hover{border-color:var(--line-2);transform:translateY(-1px)}
+ul.resource-list li::before{content:"";position:absolute;left:13px;top:19px;width:6px;height:6px;border-radius:50%;
+  background:var(--accent);opacity:.55}
+ul.resource-list li .desc{color:var(--muted);font-size:13px}
+ul.resource-list li .sep{color:var(--muted);margin:0 5px}
+ul.resource-list li.plain{color:var(--ink-2)}
+ul.resource-list li.plain::before{background:var(--muted)}
+
+/* 引用提示 */
+.quote{margin:12px 0 0;padding:12px 16px;border:1px solid var(--line);border-left:3px solid var(--quote-line);
+  border-radius:0 10px 10px 0;background:var(--quote-bg);color:var(--ink-2);font-size:13.5px;line-height:1.75}
+.quote p{margin:0}
+.quote p+p{margin-top:6px}
+.quote ul{margin:6px 0 0;padding-left:18px}
+.quote li+li{margin-top:3px}
+
+p{margin:10px 0}
+.back-top{text-align:right;margin:20px 0 0}
+.back-top a{font-size:12px;color:var(--muted)}
+.footnote{color:var(--muted);font-size:12.5px}
+
+footer{border-top:1px solid var(--line);background:var(--surface);padding:28px 0 36px;text-align:center;color:var(--muted);font-size:12.5px}
+footer .star{margin-bottom:14px}
+.empty{padding:56px 16px;text-align:center;color:var(--muted)}
+.empty strong{display:block;color:var(--ink);font-size:16px;margin-bottom:4px}
+
+.to-top{position:fixed;right:22px;bottom:22px;width:40px;height:40px;border-radius:50%;
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-2);cursor:pointer;
+  display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(8px);
+  transition:opacity .2s,transform .2s,visibility .2s}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{color:var(--accent);border-color:var(--accent)}
+.to-top svg{width:18px;height:18px}
+
+@media(max-width:680px){
+  .wrap{padding:0 16px}
+  .hero-inner{padding:36px 0 30px}
+  .nav-links{width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px;scrollbar-width:none}
+  .nav-links::-webkit-scrollbar{display:none}
+  td,th{padding:10px 11px}
+  ul.resource-list li{padding:10px 12px 10px 26px}
+  ul.resource-list li::before{left:11px}
+  .to-top{right:14px;bottom:14px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+<div class="hero-inner">
+<h1 class="hero-title">毕业后及大三大四可能会用到的资料</h1>
+<p class="hero-sub">
+  <em>对「新生手册」的补充 · 收录大三大四与毕业后可能用到的资源链接</em>
+</p>
+<p class="hero-sub">
+  <a href="https://github.com/zhanren382/Some-Materials-About-Post-Graduation/stargazers">
+    <img src="https://img.shields.io/github/stars/zhanren382/Some-Materials-About-Post-Graduation?style=flat&color=yellow" alt="Stars">
+  </a>
+  <img src="https://img.shields.io/github/repo-size/zhanren382/Some-Materials-About-Post-Graduation?style=flat&color=blue" alt="Repo Size">
+  <img src="https://img.shields.io/badge/来源-知乎、B站、CSDN-orange" alt="来源">
+  <img src="https://img.shields.io/badge/状态-基本完成-green" alt="Status">
+</p>
+</div>
+<div class="wrap notice-wrap"><div class="quote"><p><strong>使用提示</strong>：仓库以链接导航为主，建议在电脑端浏览。很多内容新生手册里也有，这里只做补充；引用了知乎的部分资料，链接失效请以实际为准。如果觉得有用，欢迎点个 ⭐ Star 支持一下。</p></div></div>
+  </div>
+</header>
+<div class="wrap notice-wrap">
+  <div class="notice">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><circle cx="12" cy="16.5" r=".6" fill="currentColor"/></svg>
+    <div><strong>关于更新：</strong>本资料的所有更新都会在 <a href="https://github.com/zhanren382/Some-Materials-About-Post-Graduation" target="_blank" rel="noopener noreferrer">https://github.com/zhanren382/Some-Materials-About-Post-Graduation</a> 上进行。这里的内容为阶段性整理，<strong>只有内容更新得差不多时才会同步更新本 HTML</strong>；如需最新资料，请以 GitHub 仓库中的 README 为准，欢迎 Star、提 Issue 或 PR 补充资源。</div>
+  </div>
+</div>
+<div class="toolbar"><div class="wrap toolbar-inner">
+  <label class="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="search" type="search" placeholder="搜索资料，如：查重、五险一金、YOLO、家教…（按 / 聚焦）" autocomplete="off" spellcheck="false" aria-label="搜索资料">
+  </label>
+  <nav class="nav-links" aria-label="分类导航"><a href="#学术">学术</a><a href="#考公">考公</a><a href="#机器学习">机器学习</a><a href="#工作与生活">工作与生活</a><a href="#赚钱">赚钱</a><a href="#杂项">杂项</a><a href="#口琴社团资料">口琴社团资料</a><a href="#建议">建议</a></nav>
+  <span class="hit" id="hit"></span>
+</div></div>
+
+<main><div class="wrap" id="content">
+<section class="section overview" id="目录总览"><div class="section-head"><span class="section-num">≡</span><h2>目录总览</h2></div>
+<div class="table-card"><table><thead><tr><th>分类</th><th>收录内容</th><th>直达</th></tr></thead><tbody><tr><td><strong>学术</strong></td><td>毕业论文 LaTeX / PPT 模板（中国海洋大学）、论文流程、查重网站、Overleaf、流程图工具、电子书下载</td><td><a href="#学术">细看 →</a></td></tr><tr><td><strong>考公</strong></td><td>编制类型、公务员部门介绍、考公流程 / 时间点 / 题型、山东选调生公告（2027）、国家公务员局专题网站、公开真题库、刷题 App（粉笔）、选岗 App（公考雷达）、B 站讲题 UP</td><td><a href="#考公">细看 →</a></td></tr><tr><td><strong>机器学习</strong></td><td>Linux 教程、Anaconda / Docker 配置、数据来源（Kaggle / Heywhale / OpenDataLab / 深证信）、Matlab 量化交易教程、YOLO 视觉模型、ROS 学习</td><td><a href="#机器学习">细看 →</a></td></tr><tr><td><strong>工作与生活</strong></td><td>简历编写、劳动合同、五险一金、工资 / 个税、就业补贴申请、发票报销、大厂薪资职级、劳动仲裁案例、人情世故指南；租房 / 保障房 / 人才公寓、宽带、电动车通勤与上牌、医保报销、高性价比人生指南、程序员延寿 / 做饭指南</td><td><a href="#工作与生活">细看 →</a></td></tr><tr><td><strong>赚钱</strong></td><td>投资与副业文章、初学者投资指南、量化炒股（指向机器学习部分）、家教简历 / 试课经验 PDF、线上家教手册 PDF</td><td><a href="#赚钱">细看 →</a></td></tr><tr><td><strong>杂项</strong></td><td>付费 VPN 机场、盗版软件 / 游戏网站、游戏 DLC 补丁、电子书下载、论文查重、B 站视频解析、在线音频处理</td><td><a href="#杂项">细看 →</a></td></tr><tr><td><strong>口琴社团资料</strong></td><td>简谱资源（B 站搜索）、滚动简谱 UP 主、口琴社 QQ 群</td><td><a href="#口琴社团资料">细看 →</a></td></tr><tr><td><strong>建议</strong></td><td>给 20 多岁大学生的建议、焦虑与人生感悟等知乎问答</td><td><a href="#建议">细看 →</a></td></tr></tbody></table></div>
+</section>
+<section class="section" id="学术"><div class="section-head"><span class="section-num">1</span><h2>学术</h2></div>
+<div class="sub-block"><div class="sub-head"><h4>工具与模板</h4></div>
+<ul class="resource-list"><li data-search="- [Overleaf](https://www.overleaf.com/) — 在线 LaTeX 写作网站">- <a href="https://www.overleaf.com/" target="_blank" rel="noopener noreferrer">Overleaf</a> — 在线 LaTeX 写作网站</li><li data-search="- [draw.io](https://app.diagrams.net/) — 在线流程图绘制工具">- <a href="https://app.diagrams.net/" target="_blank" rel="noopener noreferrer">draw.io</a> — 在线流程图绘制工具</li><li data-search="- [中国海洋大学本科生毕业论文 LaTeX 模板](https://github.com/summitgao/OUC-LaTex-bachelor)">- <a href="https://github.com/summitgao/OUC-LaTex-bachelor" target="_blank" rel="noopener noreferrer">中国海洋大学本科生毕业论文 LaTeX 模板</a></li><li data-search="- [中国海洋大学 LaTeX 学术风格 PPT 模板](https://github.com/lonelyuan/OUC-Beamer-GreenPark-Template)">- <a href="https://github.com/lonelyuan/OUC-Beamer-GreenPark-Template" target="_blank" rel="noopener noreferrer">中国海洋大学 LaTeX 学术风格 PPT 模板</a></li></ul>
+</div>
+<div class="sub-block"><div class="sub-head"><h4>论文流程与查重</h4></div>
+<ul class="resource-list"><li data-search="- [本科毕业论文流程（知乎）](https://www.zhihu.com/question/1893823354277976009)">- <a href="https://www.zhihu.com/question/1893823354277976009" target="_blank" rel="noopener noreferrer">本科毕业论文流程（知乎）</a></li><li data-search="- [论文查重网站（知乎）](https://zhuanlan.zhihu.com/p/1978850268574659060) — 毕业论文用学校内的系统查重（限三次），用 paper yy 就行了">- <a href="https://zhuanlan.zhihu.com/p/1978850268574659060" target="_blank" rel="noopener noreferrer">论文查重网站（知乎）</a> — 毕业论文用学校内的系统查重（限三次），用 paper yy 就行了</li></ul>
+</div>
+<div class="sub-block"><div class="sub-head"><h4>电子书</h4></div>
+<ul class="resource-list"><li data-search="- [电子书下载（Z-Library）](https://zh.z-library.ec/)">- <a href="https://zh.z-library.ec/" target="_blank" rel="noopener noreferrer">电子书下载（Z-Library）</a></li></ul>
+<p class="back-top"><a href="#目录总览">↑ 回到总览</a></p>
+</div>
+</section>
+<section class="section" id="考公"><div class="section-head"><span class="section-num">2</span><h2>考公</h2></div>
+<div class="sub-block"><div class="sub-head"><h4>编制与部门</h4></div>
+<ul class="resource-list"><li data-search="- [编制的几种类型（知乎）](https://www.zhihu.com/question/553627730)">- <a href="https://www.zhihu.com/question/553627730" target="_blank" rel="noopener noreferrer">编制的几种类型（知乎）</a></li><li data-search="- [如何成为公务员（知乎）](https://www.zhihu.com/question/475080513)">- <a href="https://www.zhihu.com/question/475080513" target="_blank" rel="noopener noreferrer">如何成为公务员（知乎）</a></li><li data-search="- [公务员部门职能职责及岗位介绍大全（知乎专栏）](https://zhuanlan.zhihu.com/p/548482378)">- <a href="https://zhuanlan.zhihu.com/p/548482378" target="_blank" rel="noopener noreferrer">公务员部门职能职责及岗位介绍大全（知乎专栏）</a></li><li data-search="- [公务员各大部门全面介绍（知乎专栏）](https://zhuanlan.zhihu.com/p/526986680)">- <a href="https://zhuanlan.zhihu.com/p/526986680" target="_blank" rel="noopener noreferrer">公务员各大部门全面介绍（知乎专栏）</a></li></ul>
+<div class="quote"><p>上面两个部门介绍看看就得了，谈待遇之前你得先能考进去。</p></div>
+</div>
+<div class="sub-block"><div class="sub-head"><h4>考公流程与资料</h4></div>
+<ul class="resource-list"><li data-search="- [developer2gwy：程序员到公务员](https://github.com/miss-mumu/developer2gwy) — 一份开源公务员考试的最佳实践指南，也是一部解构体制工作生活的说明手册（更新至 2024 年，部分链接可能已失效）">- <a href="https://github.com/miss-mumu/developer2gwy" target="_blank" rel="noopener noreferrer">developer2gwy：程序员到公务员</a> — 一份开源公务员考试的最佳实践指南，也是一部解构体制工作生活的说明手册（更新至 2024 年，部分链接可能已失效）</li><li data-search="- [考公时间点（知乎专栏）](https://zhuanlan.zhihu.com/p/530283447) — 2022 年整理，不过每年省考、国考的时间点基本一样">- <a href="https://zhuanlan.zhihu.com/p/530283447" target="_blank" rel="noopener noreferrer">考公时间点（知乎专栏）</a> — 2022 年整理，不过每年省考、国考的时间点基本一样</li><li data-search="- [公考题型（知乎专栏）](https://zhuanlan.zhihu.com/p/1947328239010845538)">- <a href="https://zhuanlan.zhihu.com/p/1947328239010845538" target="_blank" rel="noopener noreferrer">公考题型（知乎专栏）</a></li><li data-search="- [B 站考公讲题 UP：陈怀安_Aaa](https://space.bilibili.com/500971120)">- <a href="https://space.bilibili.com/500971120" target="_blank" rel="noopener noreferrer">B 站考公讲题 UP：陈怀安_Aaa</a></li><li data-search="- [公开真题库](https://gwy.gkzhenti.cn/)">- <a href="https://gwy.gkzhenti.cn/" target="_blank" rel="noopener noreferrer">公开真题库</a></li><li class="plain" data-search="- 刷题 App：粉笔">- 刷题 App：粉笔</li><li class="plain" data-search="- 选岗 App：公考雷达">- 选岗 App：公考雷达</li></ul>
+</div>
+<div class="sub-block"><div class="sub-head"><h4>官方公告网站</h4></div>
+<ul class="resource-list"><li data-search="- [山东省 2027 年度选拔录用选调生公告](https://linyi.dtdjzx.gov.cn/web/dtdjzx/dtrdtzgg/129481.html)">- <a href="https://linyi.dtdjzx.gov.cn/web/dtdjzx/dtrdtzgg/129481.html" target="_blank" rel="noopener noreferrer">山东省 2027 年度选拔录用选调生公告</a></li><li data-search="- [选调生这条路怎么走？（知乎）](https://www.zhihu.com/question/579987750)">- <a href="https://www.zhihu.com/question/579987750" target="_blank" rel="noopener noreferrer">选调生这条路怎么走？（知乎）</a></li><li data-search="- [国家公务员局 · 中央机关及其直属机构 2027 年度考试录用公务员专题网站](http://bm.scs.gov.cn/pp/gkweb/core/web/ui/business/home/gkhome.html)">- <a href="http://bm.scs.gov.cn/pp/gkweb/core/web/ui/business/home/gkhome.html" target="_blank" rel="noopener noreferrer">国家公务员局 · 中央机关及其直属机构 2027 年度考试录用公务员专题网站</a></li><li data-search="- [山东省省级机关及其直属机构考试网站](https://cms.dtdjzx.gov.cn/staticPage/dtzg/gwygz/lygwy/gwygzlygwy.html)">- <a href="https://cms.dtdjzx.gov.cn/staticPage/dtzg/gwygz/lygwy/gwygzlygwy.html" target="_blank" rel="noopener noreferrer">山东省省级机关及其直属机构考试网站</a></li></ul>
+</div>
+<div class="sub-block"><div class="sub-head"><h4>私货时间</h4></div>
+<ul class="resource-list"><li data-search="- [公务员未来一直会很吃香吗？（2026）](https://www.zhihu.com/question/632797077)">- <a href="https://www.zhihu.com/question/632797077" target="_blank" rel="noopener noreferrer">公务员未来一直会很吃香吗？（2026）</a></li><li data-search="- [国考冰火两重天：83 岗零报名，都是哪些熟悉单位？](https://zhuanlan.zhihu.com/p/2098389188999696515)">- <a href="https://zhuanlan.zhihu.com/p/2098389188999696515" target="_blank" rel="noopener noreferrer">国考冰火两重天：83 岗零报名，都是哪些熟悉单位？</a></li><li data-search="- [你有没有什么忠告给现在的考公人？](https://www.zhihu.com/question/542681824) — 注意回答的时间">- <a href="https://www.zhihu.com/question/542681824" target="_blank" rel="noopener noreferrer">你有没有什么忠告给现在的考公人？</a> — 注意回答的时间</li></ul>
+<p class="back-top"><a href="#目录总览">↑ 回到总览</a></p>
+</div>
+</section>
+<section class="section" id="机器学习"><div class="section-head"><span class="section-num">3</span><h2>机器学习</h2></div>
+<div class="sub-block"><div class="sub-head"><h4>环境与工具</h4></div>
+<ul class="resource-list"><li data-search="- [Linux 系统教程和指令（菜鸟教程）](https://www.runoob.com/linux/linux-tutorial.html)">- <a href="https://www.runoob.com/linux/linux-tutorial.html" target="_blank" rel="noopener noreferrer">Linux 系统教程和指令（菜鸟教程）</a></li><li data-search="- [Anaconda 官网](https://anaconda.org/)">- <a href="https://anaconda.org/" target="_blank" rel="noopener noreferrer">Anaconda 官网</a></li><li data-search="- [Anaconda 使用教程（CSDN）](https://blog.csdn.net/weixin_56197703/article/details/124630222)">- <a href="https://blog.csdn.net/weixin_56197703/article/details/124630222" target="_blank" rel="noopener noreferrer">Anaconda 使用教程（CSDN）</a></li><li data-search="- [Docker 教程（腾讯云开发者社区）](https://cloud.tencent.com/developer/article/2423877)">- <a href="https://cloud.tencent.com/developer/article/2423877" target="_blank" rel="noopener noreferrer">Docker 教程（腾讯云开发者社区）</a></li><li data-search="- [Docker 镜像加速状态](https://status.1panel.top/)">- <a href="https://status.1panel.top/" target="_blank" rel="noopener noreferrer">Docker 镜像加速状态</a></li></ul>
+</div>
+<div class="sub-block"><div class="sub-head"><h4>数据来源</h4></div>
+<ul class="resource-list"><li data-search="- [Kaggle](https://www.kaggle.com/)">- <a href="https://www.kaggle.com/" target="_blank" rel="noopener noreferrer">Kaggle</a></li><li data-search="- [Heywhale 和鲸社区](https://www.heywhale.com/auth/login?redirect=/mw/workspace/index)">- <a href="https://www.heywhale.com/auth/login?redirect=/mw/workspace/index" target="_blank" rel="noopener noreferrer">Heywhale 和鲸社区</a></li><li data-search="- [OpenDataLab](https://opendatalab.org.cn/)">- <a href="https://opendatalab.org.cn/" target="_blank" rel="noopener noreferrer">OpenDataLab</a></li><li data-search="- [深证信数据服务平台](https://webapi.cninfo.com.cn/#/marketData)">- <a href="https://webapi.cninfo.com.cn/#/marketData" target="_blank" rel="noopener noreferrer">深证信数据服务平台</a></li></ul>
+</div>
+<div class="sub-block"><div class="sub-head"><h4>教程与实战</h4></div>
+<ul class="resource-list"><li data-search="- [Matlab 量化交易教程（B 站）](https://www.bilibili.com/video/BV1as411c7dM/)">- <a href="https://www.bilibili.com/video/BV1as411c7dM/" target="_blank" rel="noopener noreferrer">Matlab 量化交易教程（B 站）</a></li><li data-search="- [视觉模型 YOLO 官网](https://docs.ultralytics.com/zh)">- <a href="https://docs.ultralytics.com/zh" target="_blank" rel="noopener noreferrer">视觉模型 YOLO 官网</a></li><li data-search="- [YOLO 实战（博客园）](https://www.cnblogs.com/sixuwuxian?page=1)">- <a href="https://www.cnblogs.com/sixuwuxian?page=1" target="_blank" rel="noopener noreferrer">YOLO 实战（博客园）</a></li><li data-search="- [ROS 学习（知乎专栏）](https://zhuanlan.zhihu.com/p/639234090)">- <a href="https://zhuanlan.zhihu.com/p/639234090" target="_blank" rel="noopener noreferrer">ROS 学习（知乎专栏）</a></li><li data-search="- [ROS 指令（CSDN）](https://blog.csdn.net/m0_58954356/article/details/155497277)">- <a href="https://blog.csdn.net/m0_58954356/article/details/155497277" target="_blank" rel="noopener noreferrer">ROS 指令（CSDN）</a></li></ul>
+<p class="back-top"><a href="#目录总览">↑ 回到总览</a></p>
+</div>
+</section>
+<section class="section" id="工作与生活"><div class="section-head"><span class="section-num">4</span><h2>工作与生活</h2></div>
+<div class="sub-block"><div class="sub-head"><h4>就业与工作部分</h4></div>
+<ul class="resource-list"><li data-search="- [简历编写（知乎专栏）](https://zhuanlan.zhihu.com/p/695527962)">- <a href="https://zhuanlan.zhihu.com/p/695527962" target="_blank" rel="noopener noreferrer">简历编写（知乎专栏）</a></li><li data-search="- [劳动合同部分（知乎）](https://www.zhihu.com/question/2069021576067027168)">- <a href="https://www.zhihu.com/question/2069021576067027168" target="_blank" rel="noopener noreferrer">劳动合同部分（知乎）</a></li><li data-search="- [工资构成和个税（知乎专栏）](https://zhuanlan.zhihu.com/p/2037930046011221411)">- <a href="https://zhuanlan.zhihu.com/p/2037930046011221411" target="_blank" rel="noopener noreferrer">工资构成和个税（知乎专栏）</a></li><li data-search="- [什么是五险一金（知乎专栏）](https://zhuanlan.zhihu.com/p/601570004)">- <a href="https://zhuanlan.zhihu.com/p/601570004" target="_blank" rel="noopener noreferrer">什么是五险一金（知乎专栏）</a></li><li data-search="- 大学生就业补贴申请（需要社保卡，直接线下找一家银行办理就行）：[链接 1](https://zhuanlan.zhihu.com/p/437481132) · [链接 2](https://zhuanlan.zhihu.com/p/268923490)">- 大学生就业补贴申请（需要社保卡，直接线下找一家银行办理就行）：<a href="https://zhuanlan.zhihu.com/p/437481132" target="_blank" rel="noopener noreferrer">链接 1</a> · <a href="https://zhuanlan.zhihu.com/p/268923490" target="_blank" rel="noopener noreferrer">链接 2</a></li><li data-search="- [发票报销（B 站）](https://www.bilibili.com/video/BV1P14y1i7Dt/)">- <a href="https://www.bilibili.com/video/BV1P14y1i7Dt/" target="_blank" rel="noopener noreferrer">发票报销（B 站）</a></li><li data-search="- [互联网大厂薪资和职级（2022 年，知乎专栏）](https://zhuanlan.zhihu.com/p/401913003)">- <a href="https://zhuanlan.zhihu.com/p/401913003" target="_blank" rel="noopener noreferrer">互联网大厂薪资和职级（2022 年，知乎专栏）</a></li><li data-search="- [劳动仲裁失败案例（知乎专栏）](https://zhuanlan.zhihu.com/p/676726944)">- <a href="https://zhuanlan.zhihu.com/p/676726944" target="_blank" rel="noopener noreferrer">劳动仲裁失败案例（知乎专栏）</a></li><li data-search="- [骑驴找马找工作（知乎，2020 年）](https://www.zhihu.com/question/346862750)">- <a href="https://www.zhihu.com/question/346862750" target="_blank" rel="noopener noreferrer">骑驴找马找工作（知乎，2020 年）</a></li><li data-search="- [人情世故指南](https://github.com/kkk-bot/HowToGetAlong)">- <a href="https://github.com/kkk-bot/HowToGetAlong" target="_blank" rel="noopener noreferrer">人情世故指南</a></li></ul>
+<div class="quote"><p>写在最后：上班摸鱼记得多刷知乎。</p></div>
+</div>
+<div class="sub-block"><div class="sub-head"><h4>私货时间</h4></div>
+<ul class="resource-list"><li data-search="- [秋招 2027 大家都怎么样了？（知乎）](https://www.zhihu.com/question/2098950710863848420)">- <a href="https://www.zhihu.com/question/2098950710863848420" target="_blank" rel="noopener noreferrer">秋招 2027 大家都怎么样了？（知乎）</a></li></ul>
+</div>
+<div class="sub-block"><div class="sub-head"><h4>生活部分</h4></div>
+</div>
+<div class="sub-block"><div class="sub-head"><h4>租房与宽带</h4></div>
+<ul class="resource-list"><li data-search="- [租房与宽带（B 站）](https://www.bilibili.com/video/BV1MDA6zHEFE/)">- <a href="https://www.bilibili.com/video/BV1MDA6zHEFE/" target="_blank" rel="noopener noreferrer">租房与宽带（B 站）</a></li></ul>
+<div class="quote"><ul><li>目前还有很多政府保障房和人才公寓，这类房源请在当地政府的官方 App 上找，比如武汉就是「安居链」App（人才公寓一般要排队，可以先租个民房慢慢排）。</li><li>宽带：政府保障房可能自带，没有的话需要自己买，在淘宝上下单上门安装即可，价格一般比自带的便宜。</li></ul></div>
+</div>
+<div class="sub-block"><div class="sub-head"><h4>通勤 / 电动车</h4></div>
+<ul class="resource-list"><li data-search="- [电动车的分类（知乎）](https://www.zhihu.com/question/532161439/answer/2520754573)">- <a href="https://www.zhihu.com/question/532161439/answer/2520754573" target="_blank" rel="noopener noreferrer">电动车的分类（知乎）</a></li><li data-search="- [学习骑电动车（B 站）](https://www.bilibili.com/video/BV1HV4y1q7Nu/)">- <a href="https://www.bilibili.com/video/BV1HV4y1q7Nu/" target="_blank" rel="noopener noreferrer">学习骑电动车（B 站）</a></li><li data-search="- [网购电瓶车（B 站）](https://www.bilibili.com/video/BV1Ji421f7yX/)">- <a href="https://www.bilibili.com/video/BV1Ji421f7yX/" target="_blank" rel="noopener noreferrer">网购电瓶车（B 站）</a></li><li data-search="- [电瓶车上牌（B 站）](https://www.bilibili.com/video/BV1QW421X7s6/)">- <a href="https://www.bilibili.com/video/BV1QW421X7s6/" target="_blank" rel="noopener noreferrer">电瓶车上牌（B 站）</a></li></ul>
+<div class="quote"><p>一些个人经验：</p><ul><li>线下买售后比较好，还可以让老板帮忙上牌，在哪买看个人。</li><li>电动车牌照最好在买车后两周内上好；头盔平时应该不用戴（作者在武汉，其他地方不清楚）。</li><li>买车后一定要备好雨衣和头盔。下大雨时务必要戴头盔——普通雨衣的面罩在暴雨中基本看不清路。</li><li>不要在下雨天单手骑车撑伞，会摔。</li><li>不要用电动自行车载成年人，多坐一个小孩还可以，除非对自己的技术很有自信。</li></ul></div>
+</div>
+<div class="sub-block"><div class="sub-head"><h4>医保报销</h4></div>
+<ul class="resource-list"><li data-search="- [医保到底是怎么报销的？（知乎专栏）](https://zhuanlan.zhihu.com/p/51385472)">- <a href="https://zhuanlan.zhihu.com/p/51385472" target="_blank" rel="noopener noreferrer">医保到底是怎么报销的？（知乎专栏）</a></li></ul>
+</div>
+<div class="sub-block"><div class="sub-head"><h4>生活指南仓库</h4></div>
+<ul class="resource-list"><li data-search="- [高性价比人生指南](https://github.com/eternity4719/HowToLiveBetter)">- <a href="https://github.com/eternity4719/HowToLiveBetter" target="_blank" rel="noopener noreferrer">高性价比人生指南</a></li><li data-search="- [程序员延寿指南 · HowToLiveLonger](https://github.com/geekan/HowToLiveLonger)">- <a href="https://github.com/geekan/HowToLiveLonger" target="_blank" rel="noopener noreferrer">程序员延寿指南 · HowToLiveLonger</a></li><li data-search="- [《程序员做饭指南》](https://github.com/Anduin2017/HowToCook)">- <a href="https://github.com/Anduin2017/HowToCook" target="_blank" rel="noopener noreferrer">《程序员做饭指南》</a></li></ul>
+</div>
+<div class="sub-block"><div class="sub-head"><h4>生活正常物价</h4></div>
+<div class="quote"><p>目录「生活正常物价」目前为占位，待补充。</p></div>
+<p class="back-top"><a href="#目录总览">↑ 回到总览</a></p>
+</div>
+</section>
+<section class="section" id="赚钱"><div class="section-head"><span class="section-num">5</span><h2>赚钱</h2></div>
+<div class="sub-block"><div class="sub-head"><h4>投资与副业</h4></div>
+<ul class="resource-list"><li data-search="- [我们正迎来一个遍地流血的时代（知乎专栏）](https://zhuanlan.zhihu.com/p/2090557412658918429)">- <a href="https://zhuanlan.zhihu.com/p/2090557412658918429" target="_blank" rel="noopener noreferrer">我们正迎来一个遍地流血的时代（知乎专栏）</a></li><li data-search="- [初学者的投资指南](https://github.com/xuchonglang/investing-for-beginners)">- <a href="https://github.com/xuchonglang/investing-for-beginners" target="_blank" rel="noopener noreferrer">初学者的投资指南</a></li><li data-search="- 量化（即用代码炒股）请到 [机器学习](#机器学习) 部分观看">- 量化（即用代码炒股）请到 <a href="#机器学习">机器学习</a> 部分观看</li><li data-search="- [Stripe 引荐流量榜](https://seo.web.cafe/referring/?view=insights)">- <a href="https://seo.web.cafe/referring/?view=insights" target="_blank" rel="noopener noreferrer">Stripe 引荐流量榜</a></li><li data-search="- [10 个利润恐怖的搞钱网站，一年做了 57W（知乎专栏）](https://zhuanlan.zhihu.com/p/2016878461810127897)">- <a href="https://zhuanlan.zhihu.com/p/2016878461810127897" target="_blank" rel="noopener noreferrer">10 个利润恐怖的搞钱网站，一年做了 57W（知乎专栏）</a></li><li data-search="- [下一个风口最可能是什么？（知乎）](https://www.zhihu.com/question/343009345)">- <a href="https://www.zhihu.com/question/343009345" target="_blank" rel="noopener noreferrer">下一个风口最可能是什么？（知乎）</a></li></ul>
+</div>
+<div class="sub-block"><div class="sub-head"><h4>家教相关文件</h4></div>
+<ul class="resource-list"><li data-search="- [家教简历以及试课经验.pdf](./赚钱/家教简历以及试课经验.pdf)">- <a href="https://github.com/zhanren382/Some-Materials-About-Post-Graduation/blob/main/赚钱/家教简历以及试课经验.pdf" target="_blank" rel="noopener noreferrer">家教简历以及试课经验.pdf</a></li><li data-search="- [线上家教手册.pdf](./赚钱/线上家教手册.pdf)">- <a href="https://github.com/zhanren382/Some-Materials-About-Post-Graduation/blob/main/赚钱/线上家教手册.pdf" target="_blank" rel="noopener noreferrer">线上家教手册.pdf</a></li></ul>
+<p class="back-top"><a href="#目录总览">↑ 回到总览</a></p>
+</div>
+</section>
+<section class="section" id="杂项"><div class="section-head"><span class="section-num">6</span><h2>杂项</h2></div>
+<div class="sub-block"><div class="sub-head"><h4>工具网站</h4></div>
+<ul class="resource-list"><li data-search="- [付费 VPN 机场](https://bigairport-mirror.com/)">- <a href="https://bigairport-mirror.com/" target="_blank" rel="noopener noreferrer">付费 VPN 机场</a></li><li data-search="- [盗版软件下载](https://www.uy5.net/)">- <a href="https://www.uy5.net/" target="_blank" rel="noopener noreferrer">盗版软件下载</a></li><li data-search="- [盗版游戏网站](https://www.gamer520.com/)">- <a href="https://www.gamer520.com/" target="_blank" rel="noopener noreferrer">盗版游戏网站</a></li><li data-search="- [游戏 DLC 补丁](https://juij.fun/)">- <a href="https://juij.fun/" target="_blank" rel="noopener noreferrer">游戏 DLC 补丁</a></li><li data-search="- [B 站视频解析](https://tools.lailiyun.com/tool/bilibili-parser/)">- <a href="https://tools.lailiyun.com/tool/bilibili-parser/" target="_blank" rel="noopener noreferrer">B 站视频解析</a></li><li data-search="- [在线音频处理](https://www.xaudiopro.com/easyedit/)">- <a href="https://www.xaudiopro.com/easyedit/" target="_blank" rel="noopener noreferrer">在线音频处理</a></li></ul>
+</div>
+<div class="sub-block"><div class="sub-head"><h4>资料与查重</h4></div>
+<ul class="resource-list"><li data-search="- [电子书下载（Z-Library）](https://zh.z-library.ec/)">- <a href="https://zh.z-library.ec/" target="_blank" rel="noopener noreferrer">电子书下载（Z-Library）</a></li><li data-search="- [论文查重网站（知乎）](https://zhuanlan.zhihu.com/p/1978850268574659060) — 用 paper yy 就行了">- <a href="https://zhuanlan.zhihu.com/p/1978850268574659060" target="_blank" rel="noopener noreferrer">论文查重网站（知乎）</a> — 用 paper yy 就行了</li></ul>
+<p class="back-top"><a href="#目录总览">↑ 回到总览</a></p>
+</div>
+</section>
+<section class="section" id="口琴社团资料"><div class="section-head"><span class="section-num">7</span><h2>口琴社团资料</h2></div>
+<ul class="resource-list"><li data-search="- 简谱在 B 站直接搜一般就有：[bilibili](https://www.bilibili.com/)">- 简谱在 B 站直接搜一般就有：<a href="https://www.bilibili.com/" target="_blank" rel="noopener noreferrer">bilibili</a></li></ul>
+<div class="sub-block"><div class="sub-head"><h4>滚动简谱 UP 主</h4></div>
+<ul class="resource-list"><li class="plain" data-search="- &lt;https://space.bilibili.com/128615547&gt;">- <a href="https://space.bilibili.com/128615547" target="_blank" rel="noopener noreferrer">https://space.bilibili.com/128615547</a></li><li class="plain" data-search="- &lt;https://space.bilibili.com/349492462&gt;">- <a href="https://space.bilibili.com/349492462" target="_blank" rel="noopener noreferrer">https://space.bilibili.com/349492462</a></li></ul>
+<div class="quote"><p>大部分资料都放在中国海洋大学口琴社 QQ 群里了。想加入社团的可以私聊我，QQ：167669391。</p></div>
+<p class="back-top"><a href="#目录总览">↑ 回到总览</a></p>
+</div>
+</section>
+<section class="section" id="建议"><div class="section-head"><span class="section-num">8</span><h2>建议</h2></div>
+<ul class="resource-list"><li data-search="- [你有什么建议给 20 多岁的大学生？（知乎）](https://www.zhihu.com/question/2105324942564897669)">- <a href="https://www.zhihu.com/question/2105324942564897669" target="_blank" rel="noopener noreferrer">你有什么建议给 20 多岁的大学生？（知乎）</a></li><li data-search="- [为什么现在的 00 后好像什么都看透了？（知乎）](https://www.zhihu.com/question/645928675)">- <a href="https://www.zhihu.com/question/645928675" target="_blank" rel="noopener noreferrer">为什么现在的 00 后好像什么都看透了？（知乎）</a></li><li data-search="- [如何解决自己的焦虑不安？（知乎）](https://www.zhihu.com/question/1887659195458881492)">- <a href="https://www.zhihu.com/question/1887659195458881492" target="_blank" rel="noopener noreferrer">如何解决自己的焦虑不安？（知乎）</a></li><li data-search="- [工作十年以后，你用什么爱好，来拯救疲惫又琐碎的生活？（知乎）](https://www.zhihu.com/question/2066711432314591019)">- <a href="https://www.zhihu.com/question/2066711432314591019" target="_blank" rel="noopener noreferrer">工作十年以后，你用什么爱好，来拯救疲惫又琐碎的生活？（知乎）</a></li><li data-search="- [到目前为止，人生最大的感悟是什么？（知乎）](https://www.zhihu.com/question/1910290822122944308)">- <a href="https://www.zhihu.com/question/1910290822122944308" target="_blank" rel="noopener noreferrer">到目前为止，人生最大的感悟是什么？（知乎）</a></li></ul>
+<p class="back-top"><a href="#目录总览">↑ 回到总览</a></p>
+</section>
+<section class="section" id="相关仓库"><div class="section-head"><span class="section-num"></span><h2>相关仓库</h2></div>
+<ul class="resource-list"><li class="plain" data-search="- 中国海洋大学新手手册：&lt;https://haida2026.cn/&gt;">- 中国海洋大学新手手册：<a href="https://haida2026.cn/" target="_blank" rel="noopener noreferrer">https://haida2026.cn/</a></li><li class="plain" data-search="- 作者书单（建设中）：&lt;https://github.com/zhanren382/miaomiao-book-list&gt;">- 作者书单（建设中）：<a href="https://github.com/zhanren382/miaomiao-book-list" target="_blank" rel="noopener noreferrer">https://github.com/zhanren382/miaomiao-book-list</a></li></ul>
+</section>
+<section class="section" id="求个Star"><div class="section-head"><span class="section-num"></span><h2>求个 Star</h2></div>
+<p>如果觉得这份资料对你有用，<strong>点个 ⭐ Star</strong> 支持一下，也方便以后快速找到：</p>
+<p class="hero-star"><a href="https://github.com/zhanren382/Some-Materials-About-Post-Graduation">
+  <img src="https://img.shields.io/github/stars/zhanren382/Some-Materials-About-Post-Graduation?style=social" alt="Star">
+</a></p>
+<p>也欢迎分享仓库链接、提 Issue 或 PR 补充资源。</p>
+</section>
+<section class="section" id="更新历史"><div class="section-head"><span class="section-num"></span><h2>更新历史</h2></div>
+<ul class="resource-list"><li class="plain" data-search="- 完成「学术」部分">- 完成「学术」部分</li><li class="plain" data-search="- 完成「考公」部分">- 完成「考公」部分</li><li class="plain" data-search="- 完成「机器学习」部分">- 完成「机器学习」部分</li><li class="plain" data-search="- 完成「工作与生活」部分（首批资源）">- 完成「工作与生活」部分（首批资源）</li><li class="plain" data-search="- 完成「赚钱」部分（首批资源）">- 完成「赚钱」部分（首批资源）</li><li class="plain" data-search="- 收录家教相关 PDF：家教简历 / 试课经验、线上家教手册">- 收录家教相关 PDF：家教简历 / 试课经验、线上家教手册</li><li class="plain" data-search="- 补充「建议」目录、医保报销等条目，并优化 README 版式">- 补充「建议」目录、医保报销等条目，并优化 README 版式</li></ul>
+<p class="back-top"><a href="#目录总览">↑ 回到总览</a></p>
+<p class="footnote"><sub>© zhanren382 · 资料仓库 · 有建议欢迎加 QQ 167669391</sub>
+</p>
+</section>
+<div class="empty" id="empty" style="display:none"><strong>没有找到匹配的资料</strong>换个关键词试试</div>
+</div></main>
+
+<footer>
+  <div class="wrap">
+    <div class="star"><a href="https://github.com/zhanren382/Some-Materials-About-Post-Graduation" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/zhanren382/Some-Materials-About-Post-Graduation?style=social" alt="Star"></a></div>
+    <div>© zhanren382 · 资料仓库 · 有建议欢迎加 QQ 167669391</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+</button>
+
+<script>
+(function(){
+  var input=document.getElementById('search');
+  var content=document.getElementById('content');
+  var items=Array.prototype.slice.call(content.querySelectorAll('ul.resource-list li'));
+  var blocks=Array.prototype.slice.call(content.querySelectorAll('.sub-block'));
+  var sections=Array.prototype.slice.call(content.querySelectorAll('.section'));
+  var nav=Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  var hit=document.getElementById('hit');
+  var empty=document.getElementById('empty');
+  var total=items.length;
+
+  function apply(){
+    var q=input.value.trim().toLowerCase();
+    var tokens=q? q.split(/\s+/) : [];
+    var shown=0;
+    items.forEach(function(li){
+      var hay=(li.getAttribute('data-search')||li.textContent).toLowerCase();
+      var ok=tokens.every(function(t){return hay.indexOf(t)>=0;});
+      li.style.display=ok?'':'none';
+      if(ok) shown++;
+      var m=li.querySelectorAll('mark');
+      for(var i=0;i<m.length;i++){var p=m[i].parentNode;p.replaceChild(document.createTextNode(m[i].textContent),m[i]);p.normalize();}
+      if(ok && q){
+        var walk=function(node){
+          if(node.nodeType===3){
+            var text=node.nodeValue, low=text.toLowerCase(), idx=-1, frag=null, last=0;
+            while((idx=low.indexOf(q,last))>=0){
+              if(!frag) frag=document.createDocumentFragment();
+              frag.appendChild(document.createTextNode(text.slice(last,idx)));
+              var mk=document.createElement('mark');mk.textContent=text.slice(idx,idx+q.length);
+              frag.appendChild(mk); last=idx+q.length;
+            }
+            if(frag){frag.appendChild(document.createTextNode(text.slice(last)));node.parentNode.replaceChild(frag,node);return;}
+          } else if(node.nodeType===1 && node.tagName!=='A'){
+            var kids=Array.prototype.slice.call(node.childNodes);kids.forEach(walk);
+          }
+        };
+        walk(li);
+      }
+    });
+    blocks.forEach(function(b){
+      var vis=Array.prototype.slice.call(b.querySelectorAll('ul.resource-list li')).some(function(li){return li.style.display!=='none';});
+      b.style.display=vis?'':'none';
+    });
+    sections.forEach(function(s){
+      if(s.classList.contains('overview')) return;
+      var vis=Array.prototype.slice.call(s.querySelectorAll('ul.resource-list li')).some(function(li){return li.style.display!=='none';});
+      s.style.display=vis?'':'none';
+    });
+    hit.textContent=q? ('显示 '+shown+' / '+total+' 条') : ('共 '+total+' 条');
+    empty.style.display=shown?'none':'block';
+  }
+  input.addEventListener('input',apply);
+  document.addEventListener('keydown',function(e){
+    if(e.key==='/' && !e.ctrlKey && !e.metaKey && document.activeElement!==input){e.preventDefault();input.focus();}
+    if(e.key==='Escape' && document.activeElement===input){input.value='';apply();input.blur();}
+  });
+
+  var navLinks=nav, sectionsAll=Array.prototype.slice.call(content.querySelectorAll('.section'));
+  function syncNav(){
+    var y=window.scrollY+140, cur='';
+    sectionsAll.forEach(function(s){if(s.offsetTop<=y && s.style.display!=='none') cur=s.id;});
+    navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+cur);});
+  }
+  window.addEventListener('scroll',syncNav,{passive:true});
+  syncNav();
+
+  var topBtn=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){topBtn.classList.toggle('show',window.scrollY>500);},{passive:true});
+  topBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  apply();
+})();
+</script>
+</body>
+</html>
