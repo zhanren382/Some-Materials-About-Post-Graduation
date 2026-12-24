@@ -241,7 +241,7 @@
 ## 建议
 
 - [你有什么建议给 20 多岁的大学生？（知乎）](https://www.zhihu.com/question/2105324942564897669)
-- [为什么现在的 00 后好像什么都看透了？（知乎）](https://www.zhihu.com/question/2105324942564897669)
+- [为什么现在的 00 后好像什么都看透了？（知乎）](https://www.zhihu.com/question/645928675)
 - [如何解决自己的焦虑不安？（知乎）](https://www.zhihu.com/question/1887659195458881492)
 - [工作十年以后，你用什么爱好，来拯救疲惫又琐碎的生活？（知乎）](https://www.zhihu.com/question/2066711432314591019)
 - [到目前为止，人生最大的感悟是什么？（知乎）](https://www.zhihu.com/question/1910290822122944308)
