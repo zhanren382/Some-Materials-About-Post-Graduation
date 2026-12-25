@@ -326,10 +326,4 @@
   <sub>© zhanren382 · 资料仓库 · 有建议欢迎加 QQ 167669391</sub>
 </p>
 
-  <sub>© zhanren382 · 资料仓库 · 有建议欢迎加 QQ 167669391</sub>
-</p>
 
-
-<p align="center">
-  <sub>© zhanren382 · 资料仓库 · 有建议欢迎加 QQ 167669391</sub>
-</p>
