@@ -19,6 +19,8 @@
 
 > **使用提示**：仓库以链接导航为主，建议在电脑端浏览。很多内容新生手册里也有，这里只做补充；引用了知乎的部分资料，链接失效请以实际为准。如果觉得有用，欢迎点个 ⭐ Star 支持一下。
 
+> **在线 HTML 版**：[资料主页](https://postgrad-guestbook.app.workbuddy.host/?sharecode=BTTOXIFHYC) · [项目留言板](https://postgrad-guestbook.app.workbuddy.host/guestbook.html?sharecode=BTTOXIFHYC) ｜ **项目 QQ 群：1134784143**
+
 ---
 
 ## 目录总览
@@ -304,7 +306,7 @@
   <img src="https://img.shields.io/github/stars/zhanren382/Some-Materials-About-Post-Graduation?style=social" alt="Star">
 </a>
 
-也欢迎分享仓库链接、提 Issue 或 PR 补充资源。
+也欢迎分享仓库链接、提 Issue 或 PR 补充资源；项目交流 QQ 群：**1134784143**。
 
 ---
 
@@ -323,7 +325,9 @@
 ---
 
 <p align="center">
-  <sub>© zhanren382 · 资料仓库 · 有建议欢迎加 QQ 167669391</sub>
+  <sub>© zhanren382 · 资料仓库 · 项目 QQ 群 1134784143 · 有建议欢迎加 QQ 167669391</sub>
+</p>
+
 </p>
 
 
