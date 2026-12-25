@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=0.5, maximum-scale=5, user-scalable=yes">
 <title>毕业后及大三大四可能会用到的资料</title>
 <meta name="description" content="对「新生手册」的补充：收录大三大四与毕业后可能用到的资源链接。">
 <style>
@@ -154,6 +154,16 @@ footer .star{margin-bottom:14px}
 .to-top.show{opacity:1;visibility:visible;transform:none}
 .to-top:hover{color:var(--accent);border-color:var(--accent)}
 .to-top svg{width:18px;height:18px}
+
+/* 手机端页面缩放 */
+.zoom-bar{display:none;position:fixed;left:14px;bottom:14px;z-index:60;align-items:center;gap:2px;padding:4px;
+  border-radius:999px;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow)}
+.zoom-bar button{border:0;background:transparent;color:var(--ink-2);cursor:pointer;display:grid;place-items:center;
+  width:34px;height:34px;border-radius:50%;padding:0;font-family:inherit;font-size:16px;font-weight:700;line-height:1;
+  -webkit-tap-highlight-color:transparent}
+.zoom-bar button:active{background:var(--accent-soft);color:var(--accent)}
+.zoom-bar .zoom-val{width:auto;min-width:52px;padding:0 8px;border-radius:999px;font-size:12.5px}
+@media(max-width:768px){.zoom-bar{display:flex}}
 
 @media(max-width:680px){
   .wrap{padding:0 16px}
@@ -350,6 +360,12 @@ footer .star{margin-bottom:14px}
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
 </button>
 
+<div class="zoom-bar" id="zoomBar" role="group" aria-label="页面缩放">
+  <button type="button" data-zoom="-1" aria-label="缩小页面">−</button>
+  <button type="button" class="zoom-val" id="zoomVal" data-zoom="0" aria-label="重置缩放">100%</button>
+  <button type="button" data-zoom="1" aria-label="放大页面">＋</button>
+</div>
+
 <script>
 (function(){
   var input=document.getElementById('search');
@@ -433,6 +449,29 @@ footer .star{margin-bottom:14px}
   }
 
   apply();
+})();
+</script>
+<script>
+(function(){
+  var KEY='page_zoom', MIN=0.8, MAX=1.6, STEP=0.1;
+  var val=document.getElementById('zoomVal');
+  function getSaved(){
+    var v=parseFloat(localStorage.getItem(KEY));
+    return isNaN(v)?1:Math.min(MAX,Math.max(MIN,v));
+  }
+  function setZoom(z){
+    z=Math.round(Math.min(MAX,Math.max(MIN,z))*10)/10;
+    document.documentElement.style.zoom=z===1?'':z;
+    if(val) val.textContent=Math.round(z*100)+'%';
+    try{localStorage.setItem(KEY,z);}catch(e){}
+  }
+  setZoom(getSaved());
+  document.querySelectorAll('.zoom-bar [data-zoom]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var d=parseInt(b.getAttribute('data-zoom'),10);
+      setZoom(d===0?1:getSaved()+d*STEP);
+    });
+  });
 })();
 </script>
 </body>
