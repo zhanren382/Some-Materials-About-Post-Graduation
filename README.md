@@ -19,9 +19,9 @@
 
 > **使用提示**：仓库以链接导航为主，建议在电脑端浏览，手机上推荐直接打开在线 HTML 版。很多内容新生手册里也有，这里只做补充；部分资料来自知乎、B 站等平台，若链接失效请以实际为准，也欢迎到留言板反馈。如果觉得有用，欢迎点个 ⭐ Star 支持一下。
 
-> **在线 HTML 版**：[资料主页](https://postgrad-guestbook.app.workbuddy.host/?sharecode=BTTOXIFHYC) · [项目留言板](https://postgrad-guestbook.app.workbuddy.host/guestbook.html?sharecode=BTTOXIFHYC) ｜ **项目 QQ 群：1134784143**
+> **在线 HTML 版**：[资料主页](https://postgrad-guestbook.app.workbuddy.host/?sharecode=BTTOXIFHYC&v=2) · [项目留言板](https://postgrad-guestbook.app.workbuddy.host/guestbook.html?sharecode=BTTOXIFHYC&v=2) ｜ **项目 QQ 群：1134784143**
 
-> 网页版支持关键词搜索、卡片布局与手机端缩放（双指捏合或左下角缩放条）；留言板可留言、回复、点赞，管理员可置顶与删除。内容累积到一定程度后才会同步更新 HTML 版，最新资料以本 README 为准；也欢迎在留言板补充资源、反馈失效链接或交流经验。
+> 网页版支持关键词搜索、卡片布局与手机端双指缩放；留言板可留言、回复、点赞，管理员可置顶与删除。内容累积到一定程度后才会同步更新 HTML 版，最新资料以本 README 为准；也欢迎在留言板补充资源、反馈失效链接或交流经验。
 
 ---
 
@@ -349,7 +349,7 @@
   <img src="https://img.shields.io/github/stars/zhanren382/Some-Materials-About-Post-Graduation?style=social" alt="Star">
 </a>
 
-也欢迎分享仓库链接，提 Issue / PR 补充资源或反馈失效链接，或到[项目留言板](https://postgrad-guestbook.app.workbuddy.host/guestbook.html?sharecode=BTTOXIFHYC)留言；项目交流 QQ 群：**1134784143**。
+也欢迎分享仓库链接，提 Issue / PR 补充资源或反馈失效链接，或到[项目留言板](https://postgrad-guestbook.app.workbuddy.host/guestbook.html?sharecode=BTTOXIFHYC&v=2)留言；项目交流 QQ 群：**1134784143**。
 
 ---
 
@@ -369,10 +369,6 @@
 <sub>[↑ 回到总览](#目录总览)</sub>
 
 ---
-
-<p align="center">
-  <sub>© zhanren382 · 资料仓库 · 项目 QQ 群 1134784143 · 有建议欢迎加 QQ 167669391</sub>
-</p>
 
 <p align="center">
   <sub>© zhanren382 · 资料仓库 · 项目 QQ 群 1134784143 · 有建议欢迎加 QQ 167669391</sub>
