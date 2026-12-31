@@ -21,6 +21,8 @@
 
 > **在线 HTML 版**：[资料主页](https://postgrad-guestbook.app.workbuddy.host/?sharecode=BTTOXIFHYC) · [项目留言板](https://postgrad-guestbook.app.workbuddy.host/guestbook.html?sharecode=BTTOXIFHYC) ｜ **项目 QQ 群：1134784143**
 
+> 网页版支持关键词搜索、卡片布局与手机端缩放（双指捏合或左下角缩放条）；留言板可留言、回复、点赞，管理员可置顶与删除。内容更新差不多时才会同步到 HTML 版，最新资料以本 README 为准。
+
 ---
 
 ## 目录总览
@@ -30,11 +32,13 @@
 | **1 学术** | 毕业论文 LaTeX / PPT 模板（中国海洋大学）、论文流程、查重网站、Overleaf、流程图工具、电子书下载 | [细看 →](#1-学术) |
 | **2 考公** | 编制类型、公务员部门介绍、考公流程 / 时间点 / 题型、山东选调生公告（2027）、国家公务员局专题网站、公开真题库、刷题 App（粉笔）、选岗 App（公考雷达）、B 站讲题 UP | [细看 →](#2-考公) |
 | **3 机器学习** | Linux 教程、Anaconda / Docker 配置、数据来源（Kaggle / Heywhale / OpenDataLab / 深证信）、Matlab 量化交易教程、YOLO 视觉模型、ROS 学习 | [细看 →](#3-机器学习) |
-| **4 工作与生活** | 简历编写、劳动合同、五险一金、工资 / 个税、就业补贴申请、发票报销、大厂薪资职级、劳动仲裁案例、人情世故指南；租房 / 保障房 / 人才公寓、宽带、电动车通勤与上牌、医保报销、高性价比人生指南、程序员延寿 / 做饭指南 | [细看 →](#4-工作与生活) |
+| **4 工作与生活** | 简历编写、求职 Agent（BossHunter / OfferPilot）、劳动合同、五险一金、工资 / 个税、就业补贴申请、发票报销、大厂薪资职级、劳动仲裁案例、人情世故指南；租房 / 保障房 / 人才公寓、宽带、电动车通勤与上牌、医保报销、高性价比人生指南、程序员延寿 / 做饭指南 | [细看 →](#4-工作与生活) |
 | **5 赚钱** | 投资与副业文章、初学者投资指南、量化炒股（指向机器学习部分）、家教简历 / 试课经验 PDF、线上家教手册 PDF | [细看 →](#5-赚钱) |
-| **6 杂项** | 付费 VPN 机场、盗版软件 / 游戏网站、游戏 DLC 补丁、电子书下载、论文查重、B 站视频解析、在线音频处理 | [细看 →](#6-杂项) |
+| **6 杂项** | 付费 VPN 机场、盗版软件 / 游戏网站、游戏 DLC 补丁、电子书下载、论文查重、B 站视频解析、在线音频处理、AI 中转站检测 | [细看 →](#6-杂项) |
 | **7 口琴社团资料** | 简谱资源（B 站搜索）、滚动简谱 UP 主、口琴社 QQ 群 | [细看 →](#7-口琴社团资料) |
 | **8 建议** | 给 20 多岁大学生的建议、焦虑与人生感悟等知乎问答 | [细看 →](#8-建议) |
+| **9 人工智能** | AI 付费与 API 是什么、中转站 / 反代 / 破甲科普、WorkBuddy 接入 API 教程、中转站检测 | [细看 →](#9-人工智能) |
+| **10 小程序** | 学习助手 v1.0「问津」：接入自己的 AI API，知识梳理、智能出题、题目解析、错题本（单文件 HTML） | [细看 →](#10-小程序) |
 
 ---
 
@@ -147,6 +151,7 @@
 |  |  |
 | :--- | :--- |
 | [简历编写（知乎专栏）](https://zhuanlan.zhihu.com/p/695527962) | [劳动合同部分（知乎）](https://www.zhihu.com/question/2069021576067027168) |
+| [BossHunter（求职自动化工具）](https://github.com/shengjidaguai-china/BossHunter)<br><sub>减少重复搜索、筛选与沟通准备，所有投递必须先经过本人确认</sub> | [OfferPilot（开源个人求职 Agent）](https://github.com/offercontext/offerPilot)<br><sub>本地优先，管理投递、分析岗位、起草材料与安排面试；写入需确认，不自动投递</sub> |
 | [工资构成和个税（知乎专栏）](https://zhuanlan.zhihu.com/p/2037930046011221411) | [什么是五险一金（知乎专栏）](https://zhuanlan.zhihu.com/p/601570004) |
 | 大学生就业补贴申请（需要社保卡，直接线下找一家银行办理就行）：[链接 1](https://zhuanlan.zhihu.com/p/437481132) · [链接 2](https://zhuanlan.zhihu.com/p/268923490) | [发票报销（B 站）](https://www.bilibili.com/video/BV1P14y1i7Dt/) |
 | [互联网大厂薪资和职级（2022 年，知乎专栏）](https://zhuanlan.zhihu.com/p/401913003) | [劳动仲裁失败案例（知乎专栏）](https://zhuanlan.zhihu.com/p/676726944) |
@@ -243,6 +248,7 @@
 | [付费 VPN 机场](https://bigairport-mirror.com/) | [盗版软件下载](https://www.uy5.net/) |
 | [盗版游戏网站](https://www.gamer520.com/) | [游戏 DLC 补丁](https://juij.fun/) |
 | [B 站视频解析](https://tools.lailiyun.com/tool/bilibili-parser/) | [在线音频处理](https://www.xaudiopro.com/easyedit/) |
+| [AI 中转站检测](https://www.aiapipk.com/detect/?tab=suite)<br><sub>检测 API 中转站可用性</sub> |  |
 
 
 ### 资料与查重
@@ -289,6 +295,41 @@
 
 ---
 
+## 9 人工智能
+
+### 入门与科普
+
+|  |  |
+| :--- | :--- |
+| [AI 还要付费？API 是什么？怎么去使用？（B 站）](https://www.bilibili.com/video/BV1FvE86iEQU/) | [中转站、反代、破甲到底是啥？（B 站）](https://www.bilibili.com/video/BV1Ct2NzHEaL/) |
+| [WorkBuddy 接入 API 教程（B 站）](https://www.bilibili.com/video/BV1YbUTzjEcg/)<br><sub>接入 API 基本都是这个流程</sub> | [中转站检测](https://www.aiapipk.com/detect/?tab=suite)<br><sub>中转站真假难辨，建议先检测再自行选择信得过的中转站付费买 API</sub> |
+
+
+> 注：中转站属于灰色地带，请自行甄别再付费。
+
+<sub>[↑ 回到总览](#目录总览)</sub>
+
+---
+
+## 10 小程序
+
+### 学习助手 v1.0（问津）
+
+|  |  |
+| :--- | :--- |
+| [问津 · AI 学习助手 v1.0（单文件 HTML）](./小程序/学习助手_v1.0.html)<br><sub>连接自己的 AI API：知识梳理、智能出题、题目解析、错题本、学习记录</sub> |  |
+
+
+> 使用提示：
+> - 下载后用浏览器打开即可，无需安装；首次使用先在「API 设置」里填入自己的 API Key（密钥仅保存在本机浏览器）。
+> - 支持导入 TXT / MD / PDF / DOCX 格式的资料和试卷；解析 PDF 前会先估算费用并请你确认。
+> - 知识档案保存在本机浏览器（IndexedDB），换设备或清理浏览器数据不会同步，重要档案请定期导出备份。
+> - 小程序目录目前仍在建设，后续内容会继续补充。
+
+<sub>[↑ 回到总览](#目录总览)</sub>
+
+---
+
 ## 相关仓库
 
 |  |  |
@@ -318,6 +359,8 @@
 | 完成「机器学习」部分 | 完成「工作与生活」部分（首批资源） |
 | 完成「赚钱」部分（首批资源） | 收录家教相关 PDF：家教简历 / 试课经验、线上家教手册 |
 | 补充「建议」目录、医保报销等条目，并优化 README 版式 |  |
+| 新增「人工智能」「小程序」部分，收录 AI API 教程与问津学习助手 v1.0 | 就业部分补充 BossHunter / OfferPilot，杂项补充 AI 中转站检测 |
+| 上线在线 HTML 版与项目留言板，支持搜索、手机端缩放与留言互动 |  |
 
 
 <sub>[↑ 回到总览](#目录总览)</sub>
@@ -326,8 +369,6 @@
 
 <p align="center">
   <sub>© zhanren382 · 资料仓库 · 项目 QQ 群 1134784143 · 有建议欢迎加 QQ 167669391</sub>
-</p>
-
 </p>
 
 
