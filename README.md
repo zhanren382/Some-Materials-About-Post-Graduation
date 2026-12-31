@@ -2,10 +2,10 @@
   <img src="https://capsule-render.vercel.app/api?type=soft&height=160&color=0:3b6ef6,100:10a37f" alt="毕业后资料库" width="100%">
 </p>
 
-<h1 align="center">毕业后及大三大四可能会用到的资料</h1>
+<h1 align="center">大三大四及毕业后可能会用到的资料</h1>
 
 <p align="center">
-  <em>对「新生手册」的补充 · 收录大三大四与毕业后可能用到的资源链接</em>
+  <em>对「新生手册」的补充 · 论文 / 考公 / 求职 / 生活 / 技能学习资源导航</em>
 </p>
 
 <p align="center">
@@ -14,14 +14,14 @@
   </a>
   <img src="https://img.shields.io/github/repo-size/zhanren382/Some-Materials-About-Post-Graduation?style=flat&color=blue" alt="Repo Size">
   <img src="https://img.shields.io/badge/来源-知乎、B站、CSDN-orange" alt="来源">
-  <img src="https://img.shields.io/badge/状态-基本完成-green" alt="Status">
+  <img src="https://img.shields.io/badge/状态-持续更新-green" alt="Status">
 </p>
 
-> **使用提示**：仓库以链接导航为主，建议在电脑端浏览。很多内容新生手册里也有，这里只做补充；引用了知乎的部分资料，链接失效请以实际为准。如果觉得有用，欢迎点个 ⭐ Star 支持一下。
+> **使用提示**：仓库以链接导航为主，建议在电脑端浏览，手机上推荐直接打开在线 HTML 版。很多内容新生手册里也有，这里只做补充；部分资料来自知乎、B 站等平台，若链接失效请以实际为准，也欢迎到留言板反馈。如果觉得有用，欢迎点个 ⭐ Star 支持一下。
 
 > **在线 HTML 版**：[资料主页](https://postgrad-guestbook.app.workbuddy.host/?sharecode=BTTOXIFHYC) · [项目留言板](https://postgrad-guestbook.app.workbuddy.host/guestbook.html?sharecode=BTTOXIFHYC) ｜ **项目 QQ 群：1134784143**
 
-> 网页版支持关键词搜索、卡片布局与手机端缩放（双指捏合或左下角缩放条）；留言板可留言、回复、点赞，管理员可置顶与删除。内容更新差不多时才会同步到 HTML 版，最新资料以本 README 为准。
+> 网页版支持关键词搜索、卡片布局与手机端缩放（双指捏合或左下角缩放条）；留言板可留言、回复、点赞，管理员可置顶与删除。内容累积到一定程度后才会同步更新 HTML 版，最新资料以本 README 为准；也欢迎在留言板补充资源、反馈失效链接或交流经验。
 
 ---
 
@@ -29,14 +29,13 @@
 
 | 分类 | 收录内容 | 直达 |
 | :--- | :--- | :---: |
-| 分类 | 收录内容 | 直达 |
 | **1 学术** | 毕业论文 LaTeX / PPT 模板（中国海洋大学）、论文流程、查重网站、Overleaf、流程图工具、电子书下载 | [细看 →](#1-学术) |
 | **2 考公** | 编制类型、公务员部门介绍、考公流程 / 时间点 / 题型、山东选调生公告（2027）、国家公务员局专题网站、公开真题库、刷题 App（粉笔）、选岗 App（公考雷达）、B 站讲题 UP | [细看 →](#2-考公) |
 | **3 工作与生活** | 简历编写、求职 Agent（BossHunter / OfferPilot）、劳动合同、五险一金、工资 / 个税、就业补贴申请、发票报销、大厂薪资职级、劳动仲裁案例、人情世故指南；租房 / 保障房 / 人才公寓、宽带、电动车通勤与上牌、医保报销、高性价比人生指南、程序员延寿 / 做饭指南 | [细看 →](#3-工作与生活) |
-| **4 赚钱** | 投资与副业文章、初学者投资指南、量化炒股（指向机器学习部分）、家教简历 / 试课经验 PDF、线上家教手册 PDF | [细看 →](#4-赚钱) |
+| **4 赚钱** | 投资与副业文章、初学者投资指南、量化交易（详见机器学习）、家教简历 / 试课经验 PDF、线上家教手册 PDF | [细看 →](#4-赚钱) |
 | **5 机器学习** | Linux 教程、Anaconda / Docker 配置、数据来源（Kaggle / Heywhale / OpenDataLab / 深证信）、Matlab 量化交易教程、YOLO 视觉模型、ROS 学习 | [细看 →](#5-机器学习) |
-| **6 人工智能** | AI 付费与 API 是什么、中转站 / 反代 / 破甲科普、WorkBuddy 接入 API 教程、中转站检测 | [细看 →](#6-人工智能) |
-| **7 小程序** | 学习助手 v1.0「问津」：接入自己的 AI API，知识梳理、智能出题、题目解析、错题本（单文件 HTML） | [细看 →](#7-小程序) |
+| **6 人工智能** | AI 付费与 API 入门、中转站 / 反代 / 破甲科普、WorkBuddy 接入 API 教程、中转站检测 | [细看 →](#6-人工智能) |
+| **7 小程序** | 学习助手 v1.0（问津）：接入自己的 AI API，知识梳理、智能出题、题目解析、错题本（单文件 HTML） | [细看 →](#7-小程序) |
 | **8 杂项** | 付费 VPN 机场、盗版软件 / 游戏网站、游戏 DLC 补丁、电子书下载、论文查重、B 站视频解析、在线音频处理、AI 中转站检测 | [细看 →](#8-杂项) |
 | **9 口琴社团资料** | 简谱资源（B 站搜索）、滚动简谱 UP 主、口琴社 QQ 群 | [细看 →](#9-口琴社团资料) |
 | **10 建议** | 给 20 多岁大学生的建议、焦虑与人生感悟等知乎问答 | [细看 →](#10-建议) |
@@ -122,7 +121,7 @@
 | [简历编写（知乎专栏）](https://zhuanlan.zhihu.com/p/695527962) | [劳动合同部分（知乎）](https://www.zhihu.com/question/2069021576067027168) |
 | [BossHunter（求职自动化工具）](https://github.com/shengjidaguai-china/BossHunter)<br><sub>减少重复搜索、筛选与沟通准备，所有投递必须先经过本人确认</sub> | [OfferPilot（开源个人求职 Agent）](https://github.com/offercontext/offerPilot)<br><sub>本地优先，管理投递、分析岗位、起草材料与安排面试；写入需确认，不自动投递</sub> |
 | [工资构成和个税（知乎专栏）](https://zhuanlan.zhihu.com/p/2037930046011221411) | [什么是五险一金（知乎专栏）](https://zhuanlan.zhihu.com/p/601570004) |
-| 大学生就业补贴申请（需要社保卡，直接线下找一家银行办理就行）：[链接 1](https://zhuanlan.zhihu.com/p/437481132) · [链接 2](https://zhuanlan.zhihu.com/p/268923490) | [发票报销（B 站）](https://www.bilibili.com/video/BV1P14y1i7Dt/) |
+| 大学生就业补贴申请（需要社保卡，直接去银行线下办理即可）：[链接 1](https://zhuanlan.zhihu.com/p/437481132) · [链接 2](https://zhuanlan.zhihu.com/p/268923490) | [发票报销（B 站）](https://www.bilibili.com/video/BV1P14y1i7Dt/) |
 | [互联网大厂薪资和职级（2022 年，知乎专栏）](https://zhuanlan.zhihu.com/p/401913003) | [劳动仲裁失败案例（知乎专栏）](https://zhuanlan.zhihu.com/p/676726944) |
 | [骑驴找马找工作（知乎，2020 年）](https://www.zhihu.com/question/346862750) | [人情世故指南](https://github.com/kkk-bot/HowToGetAlong) |
 
@@ -158,10 +157,10 @@
 
 > 一些个人经验：
 > - 线下买售后比较好，还可以让老板帮忙上牌，在哪买看个人。
-> - 电动车牌照最好在买车后两周内上好；头盔平时应该不用戴（作者在武汉，其他地方不清楚）。
+> - 电动车牌照最好在买车后两周内上好；戴不戴头盔请以当地规定和路况为准（作者在武汉，其他城市不清楚）。
 > - 买车后一定要备好雨衣和头盔。下大雨时务必要戴头盔——普通雨衣的面罩在暴雨中基本看不清路。
 > - 不要在下雨天单手骑车撑伞，会摔。
-> - 不要用电动自行车载成年人，多坐一个小孩还可以，除非对自己的技术很有自信。
+> - 不要用电动自行车载成年人；带小孩也要以安全为先，并留意当地规定。
 
 #### 医保报销
 
@@ -180,7 +179,7 @@
 
 #### 生活正常物价
 
-> 目录「生活正常物价」目前为占位，待补充。
+> 「生活正常物价」暂为占位，后续补充。
 
 <sub>[↑ 回到总览](#目录总览)</sub>
 
@@ -247,16 +246,18 @@
 |  |  |
 | :--- | :--- |
 | [AI 还要付费？API 是什么？怎么去使用？（B 站）](https://www.bilibili.com/video/BV1FvE86iEQU/) | [中转站、反代、破甲到底是啥？（B 站）](https://www.bilibili.com/video/BV1Ct2NzHEaL/) |
-| [WorkBuddy 接入 API 教程（B 站）](https://www.bilibili.com/video/BV1YbUTzjEcg/)<br><sub>接入 API 基本都是这个流程</sub> | [中转站检测](https://www.aiapipk.com/detect/?tab=suite)<br><sub>中转站真假难辨，建议先检测再自行选择信得过的中转站付费买 API</sub> |
+| [WorkBuddy 接入 API 教程（B 站）](https://www.bilibili.com/video/BV1YbUTzjEcg/)<br><sub>接入 API 基本都是这个流程</sub> | [中转站检测](https://www.aiapipk.com/detect/?tab=suite)<br><sub>检测常用 AI 中转站是否可用</sub> |
 
 
-> 注：中转站属于灰色地带，请自行甄别再付费。
+> 注：中转站真假难辨，且多属灰色地带，请自行甄别、谨慎付费。
 
 <sub>[↑ 回到总览](#目录总览)</sub>
 
 ---
 
 ## 7 小程序
+
+> 说明：这里收录的是轻量自研小工具；学习助手为单文件 HTML 网页应用，下载后直接用浏览器打开，无需安装。
 
 ### 学习助手 v1.0（问津）
 
@@ -268,8 +269,8 @@
 > 使用提示：
 > - 下载后用浏览器打开即可，无需安装；首次使用先在「API 设置」里填入自己的 API Key（密钥仅保存在本机浏览器）。
 > - 支持导入 TXT / MD / PDF / DOCX 格式的资料和试卷；解析 PDF 前会先估算费用并请你确认。
-> - 知识档案保存在本机浏览器（IndexedDB），换设备或清理浏览器数据不会同步，重要档案请定期导出备份。
-> - 小程序目录目前仍在建设，后续内容会继续补充。
+> - 知识档案保存在本机浏览器（IndexedDB），换设备或清理浏览器数据后不会同步，重要档案请定期导出备份。
+> - 小程序目录仍在建设，后续会继续补充。
 
 <sub>[↑ 回到总览](#目录总览)</sub>
 
@@ -348,7 +349,7 @@
   <img src="https://img.shields.io/github/stars/zhanren382/Some-Materials-About-Post-Graduation?style=social" alt="Star">
 </a>
 
-也欢迎分享仓库链接、提 Issue 或 PR 补充资源；项目交流 QQ 群：**1134784143**。
+也欢迎分享仓库链接，提 Issue / PR 补充资源或反馈失效链接，或到[项目留言板](https://postgrad-guestbook.app.workbuddy.host/guestbook.html?sharecode=BTTOXIFHYC)留言；项目交流 QQ 群：**1134784143**。
 
 ---
 
@@ -368,6 +369,10 @@
 <sub>[↑ 回到总览](#目录总览)</sub>
 
 ---
+
+<p align="center">
+  <sub>© zhanren382 · 资料仓库 · 项目 QQ 群 1134784143 · 有建议欢迎加 QQ 167669391</sub>
+</p>
 
 <p align="center">
   <sub>© zhanren382 · 资料仓库 · 项目 QQ 群 1134784143 · 有建议欢迎加 QQ 167669391</sub>
